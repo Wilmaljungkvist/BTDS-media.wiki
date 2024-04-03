@@ -7,7 +7,7 @@
 - [Rapport](/Dokument/Slutrapport)
 - [Projektvision](/Dokument/Projektvision)
 - [Arkitektur och systemdesgin](/Dokument/Arkitektur)
-- [Kravspecifikation](Kravspecifikation)
+- [Kravspecifikation](Kravspec)
 - [Ordlista](/Dokument/Ordlista)
 
 #### Testning
