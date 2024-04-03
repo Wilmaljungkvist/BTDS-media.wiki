@@ -4,11 +4,11 @@
 
 #### Dokumentation
 
-- [Rapport](/Slutrapport)
-- [Projektvision](/Projektvision)
-- [Arkitektur och systemdesgin](/Arkitektur)
+- [Rapport](Slutrapport)
+- [Projektvision](Projektvision)
+- [Arkitektur och systemdesgin](Arkitektur)
 - [Kravspecifikation](Kravspec)
-- [Ordlista](/Ordlista)
+- [Ordlista](Ordlista)
 
 #### Testning
 
