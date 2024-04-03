@@ -7,7 +7,19 @@ På sidan ska besökare kunna lyssna på podcasten, ta del av information och en
  
 
 #### Användar-/målgrupper
+**Målgrupp:**
 
+Målgruppen för BTDS Media-podd är lyssnare av "Straight Up" och "Cutting-edge". Dessa lyssnare är främst individer som är intresserade av samhällsfrågor och som uppskattar att höra olika åsikter och perspektiv från människor med olika bakgrund och åsikter. Dessa lyssnare kan vara av olika åldrar och från olika geografiska områden, men de delar gemensamt intresset för att få en mångfaldig och intressant syn på aktuella ämnen och samhällsfrågor.
+
+**Användare:**
+
+1. **Lyssnare av "Straight Up" och "Cutting-edge":** Dessa användare är huvudmålgruppen för BTDS Media-webbsidan. De besöker sidan för att lyssna på de senaste avsnitten av de båda podcasterna, få information om programledare, gäster och ämnen samt att kontakta teamet bakom podden.
+
+2. **Potentiella lyssnare:** Det finns också en potentiell grupp användare som ännu inte är bekanta med "Straight Up" och "Cutting-edge", men som kan hitta sidan genom sökningar eller rekommendationer. Dessa användare kan vara intresserade av att utforska de olika podcasterna och bli en del av målgruppen.
+
+3. **Teamet bakom podden:** Medlemmarna i "Straight Up" och "Cutting-edge" teamet utgör också en viktig användargrupp. De behöver kunna hantera och uppdatera innehållet på sidan samt ha en enkel och effektiv kommunikationskanal för sina lyssnare.
+
+Genom att fokusera på att tillfredsställa behoven hos dessa användargrupper kan BTDS Media-webbsidan bli en central plats för lyssnare att upptäcka, lyssna på och engagera sig i "Straight Up" och "Cutting-edge" podcasterna. 
 
 
 #### Marknad
