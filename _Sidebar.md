@@ -24,9 +24,3 @@
 - [Testrapport](Testrapport%207) iteration 7
 - [Testrapport](Testrapport%208) iteration 8
 - [Testrapport](Testrapport%209) iteration 9
-
-### Applikationen
-
-- [Källkod](K%C3%A4llkod)
-- [Körbar version av applikationen](K%C3%B6rbar)
-- [Demonstrationsfilm](Demonstrationsfilm)
