@@ -74,6 +74,15 @@ När det kommer nya avsnitt ska det automatiskt läggas till i fliken där avsni
 
 Det finns ett stycke med text under varje avsnitt som kort beskriver avsnittet.
 
+### _**1.9 Admin panel**_
+
+**Beskrivning:** En admin ska kunna logga in på webbsidan för att kunna redigera.
+ 
+**Kravet är uppfyllt när:**
+
+1. Det finns en admin panel.
+2. Det går att logga in.
+3. Det går att redigera webbsidan via admin panelen.
 
 
 ## 2 Icke - funktionella krav
