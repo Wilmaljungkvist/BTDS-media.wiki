@@ -84,6 +84,17 @@ Det finns ett stycke med text under varje avsnitt som kort beskriver avsnittet.
 2. Det går att logga in.
 3. Det går att redigera webbsidan via admin panelen.
 
+### _**1.10 Kontakt**_
+
+**Beskrivning:** Det ska finnas ett formulär där det ska gå att kontakta skaparna utav podden.
+ 
+**Kravet är uppfyllt när:**
+
+1. Det finns ett formulär där man kan kontakta skaparna av podden. 
+2. Det går att skriva i formuläret. 
+3. Det går att skicka formuläret till personen som står som ansvarig för varje podd. 
+4. Personen som skickar formuläret behöver inte veta om någon mail till den ansvariga personen. 
+
 
 ## 2 Icke - funktionella krav
 
