@@ -25,11 +25,11 @@ TC7.1 |   |   |   |   |   |   | Inte implementerat  |
 TC7.2 |   |   |   |   |   |   |  Inte implementerat |  
 TC7.3 |   |   |   |   |   |   |  Inte implementerat |  
 TC7.4 |   |   |   |   |   |   |  Inte implementerat |  
-TC8.1 |   |   |   |   |   |   |   |  
-TC8.2 |   |   |   |   |   |   |   |  
-TC8.3 |   |   |   |   |   |   |   |  
-TC8.4 |   |   |   |   |   |   |   |  
-TC8.5 |   |   |   |   |   |   |   | 
+TC8.1 |   |   |   |   |   |   |   |  Inte implementerat
+TC8.2 |   |   |   |   |   |   |   |  Inte implementerat
+TC8.3 |   |   |   |   |   |   |   |  Inte implementerat
+TC8.4 |   |   |   |   |   |   |   |  Inte implementerat
+TC8.5 |   |   |   |   |   |   |   | Inte implementerat
 | COVERAGE & SUCCESS |  | OK |  |  |  |  |  |
 
 **Kommentar:** Har denna veckan implementerat headern och basen till routsen, vilket även funkar.
