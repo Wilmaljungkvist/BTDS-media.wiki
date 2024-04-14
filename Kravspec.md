@@ -24,31 +24,9 @@ Startsidan är en sida där information om media sidan visas.
 
 **Kravet är uppfyllt när:**
 1. Det finns en footer. 
-2. Det går att hitta information om hur man tar kontakt, samarbete etc…
+2. Det går att hitta information om hur man tar kontakt, samarbete etc… 
 
-
-### _**1.4 Flik för Cutting-edge**_
-
-**Beskrivning:** Användaren ska kunna gå från startsidan till en sida för cutting-edge. 
-
-**Kravet är uppfyllt när:**
-
-Användaren ska kunna trycka på cutting-edge från startsidan och då komma till en sida med avsnitt och information om denna. 
-
-
-### _**1.5 Flik för Straight-up**_
-
-**Beskrivning:** Användaren ska kunna gå från startsidan till en sida för Straight-up. 
-
-**Kravet är uppfyllt när:**
-
-Användaren ska kunna trycka på Straight-up från startsidan och då komma till en sida med avsnitt och information om denna. 
-
-
-
-
-
-### _**1.6 Uppdatera när nya avsnitt kommer ut**_
+### _**1.4 Uppdatera när nya avsnitt kommer ut**_
 
 **Beskrivning:** När nya avsnitt kommer ut ska sidan automatiskt uppdateras och lägga till det nya avsnittet.
 
@@ -57,7 +35,7 @@ Användaren ska kunna trycka på Straight-up från startsidan och då komma till
 När det kommer nya avsnitt ska det automatiskt läggas till i fliken där avsnitten till podden finns. 
 
 
-### _**1.7 Lyssna på podd**_
+### _**1.5 Lyssna på podd**_
       
 **Beskrivning:** Användare ska kunna lyssna på podden direkt från webbsidan.
 
@@ -66,7 +44,7 @@ När det kommer nya avsnitt ska det automatiskt läggas till i fliken där avsni
 1. Avsnitten finns att visa.
 2. Det går att trycka på avsnittet och då kunna lyssna på podden direkt på sidan. 
 
-### _**1.8 Information av avsnitt**_
+### _**1.6 Information av avsnitt**_
 
 **Beskrivning:** Varje avsnitt ska ha en kort beskrivning under den inbäddade länken. 
  
@@ -74,7 +52,7 @@ När det kommer nya avsnitt ska det automatiskt läggas till i fliken där avsni
 
 Det finns ett stycke med text under varje avsnitt som kort beskriver avsnittet.
 
-### _**1.9 Admin panel**_
+### _**1.7 Admin panel**_
 
 **Beskrivning:** En admin ska kunna logga in på webbsidan för att kunna redigera.
  
@@ -84,7 +62,7 @@ Det finns ett stycke med text under varje avsnitt som kort beskriver avsnittet.
 2. Det går att logga in.
 3. Det går att redigera webbsidan via admin panelen.
 
-### _**1.10 Kontakt**_
+### _**1.8 Kontakt**_
 
 **Beskrivning:** Det ska finnas ett formulär där det ska gå att kontakta skaparna utav podden.
  
