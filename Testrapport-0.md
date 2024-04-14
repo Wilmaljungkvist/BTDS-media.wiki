@@ -8,23 +8,23 @@
 
 Test | UC1 | UC2 | UC3 | UC4 | UC5 | UC6 | UC7 | UC8
 -- | -- | -- | -- | -- | -- | -- | -- | --
-TC1.1 |   |   |   |   |   |   |   |  
-TC1.2 |   |   |   |   |   |   |   |  
-TC1.3 |   |   |   |   |   |   |   |  
+TC1.1 | Inte implementerat  |   |   |   |   |   |   |  
+TC1.2 | Inte implementerat  |   |   |   |   |   |   |  
+TC1.3 | Inte implementerat  |   |   |   |   |   |   |  
 TC2.1 |   |  Pass |   |   |   |   |   |  
 TC2.2 |   | Pass  |   |   |   |   |   |  
 TC2.3 |   | Pass  |   |   |   |   |   |  
-TC3 |   |   |   |   |   |   |   |  
-TC4.1 |   |   |   |   |   |   |   |  
-TC4.2 |   |   |   |   |   |   |   |  
-TC5.1 |   |   |   |   |   |   |   |  
-TC5.2 |   |   |   |   |   |   |   |  
-TC6.1 |   |   |   |   |   |   |   |  
-TC6.2 |   |   |   |   |   |   |   |  
-TC7.1 |   |   |   |   |   |   |   |  
-TC7.2 |   |   |   |   |   |   |   |  
-TC7.3 |   |   |   |   |   |   |   |  
-TC7.4 |   |   |   |   |   |   |   |  
+TC3 |   |   | Inte implementerat  |   |   |   |   |  
+TC4.1 |   |   |   | Inte implementerat  |   |   |   |  
+TC4.2 |   |   |   |  Inte implementerat |   |   |   |  
+TC5.1 |   |   |   |   |  Inte implementerat |   |   |  
+TC5.2 |   |   |   |   |  Inte implementerat |   |   |  
+TC6.1 |   |   |   |   |   | Inte implementerat  |   |  
+TC6.2 |   |   |   |   |   |  Inte implementerat |   |  
+TC7.1 |   |   |   |   |   |   | Inte implementerat  |  
+TC7.2 |   |   |   |   |   |   |  Inte implementerat |  
+TC7.3 |   |   |   |   |   |   |  Inte implementerat |  
+TC7.4 |   |   |   |   |   |   |  Inte implementerat |  
 TC8.1 |   |   |   |   |   |   |   |  
 TC8.2 |   |   |   |   |   |   |   |  
 TC8.3 |   |   |   |   |   |   |   |  
