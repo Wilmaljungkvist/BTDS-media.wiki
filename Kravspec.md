@@ -2,9 +2,9 @@
 
 ## **1 Funktionella krav**
 
-### _**1.1 Startsida - Information om Media.**_
+### _**1.1 Startsida - Information om BDTS media och poddar.**_
 
-**Beskrivning:** Startsidan ska presentera media sidan och information kring den. 
+**Beskrivning:** Startsidan för BDTS media och startsidan för poddarna ska presentera information om dessa. 
 
 **Kravet är uppfyllt när:** 
 Startsidan är en sida där information om media sidan visas.
