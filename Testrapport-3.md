@@ -30,6 +30,6 @@ TC8.2 |   |   |   |   |   |   |   |  Pass
 TC8.3 |   |   |   |   |   |   |   |  Pass
 TC8.4 |   |   |   |   |   |   |   |  Pass
 TC8.5 |   |   |   |   |   |   |   | Pass
-| COVERAGE & SUCCESS | Ok | OK |  |  |  |  | 25% Ok  | Ok
+| COVERAGE & SUCCESS | Ok | OK |  |  |  |  | Ok  | Ok
 
 **Kommentar:** Har denna veckan implementerat så att admins kan skapa nya admins, se alla kontakter och ändra lösenord.
