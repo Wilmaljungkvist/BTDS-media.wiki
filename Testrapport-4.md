@@ -30,6 +30,6 @@ TC8.2 |   |   |   |   |   |   |   |  Pass
 TC8.3 |   |   |   |   |   |   |   |  Pass
 TC8.4 |   |   |   |   |   |   |   |  Pass
 TC8.5 |   |   |   |   |   |   |   | Pass
-| COVERAGE & SUCCESS | Ok | OK |  |  |  |  | Ok  | Ok
+| COVERAGE & SUCCESS | Ok | Ok| Ok |  |  |  | Ok  | Ok
 
 **Kommentar:** Har denna veckan implementerat så att det går att skapa inlägg för de olika sidorna. 
