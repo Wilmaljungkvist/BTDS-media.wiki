@@ -11,7 +11,7 @@ Startsidan är en sida där information om media sidan visas.
 
 ### _**1.2 Header**_
 
-**Beskrivning:** En header ska finnas som ska innehålla poddens logotyp för att komma till startsidan. Start för att också komma till startsidan. Podden för att komma till podden och forum för att komma till forumet där användare kan diskutera podden tillsammans. 
+**Beskrivning:** En header ska finnas som ska innehålla poddens logotyp och enklare navigering på webbsidan. 
 
 **Kravet är uppfyllt när:**
 1. Genom att trycka på logotypen kommer användaren till startsidan.
