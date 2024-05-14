@@ -20,7 +20,7 @@ Startsidan är en sida där information om media sidan visas.
 
 ### _**1.3 Footer**_
 
-**Beskrivning:** En footer ska finnas där det ska gå att hitta information, hur man tar kontakt, information om sidan och eventuell annan information. 
+**Beskrivning:** En footer ska finnas där det ska gå att hitta information om sociala medier och kunna köpa från deras shop.  
 
 **Kravet är uppfyllt när:**
 1. Det finns en footer. 
