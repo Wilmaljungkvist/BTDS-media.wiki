@@ -4,12 +4,10 @@
 
 #### Dokumentation
 
-- [Rapport](Slutrapport)
 - [Projektvision](Projektvision)
 - [Arkitektur och systemdesgin](Arkitektur)
 - [Kravspecifikation](Kravspec)
 - [Prototyp](prototyp)
-- [Ordlista](Ordlista)
 
 #### Testning
 
