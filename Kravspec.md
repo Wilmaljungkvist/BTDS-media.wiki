@@ -24,7 +24,7 @@ Startsidan är en sida där information om media sidan visas.
 
 **Kravet är uppfyllt när:**
 1. Det finns en footer. 
-2. Det går att hitta information om hur man tar kontakt, samarbete etc… 
+2. Det går att hitta information om sociala medier och kunna köpa från deras shop. 
 
 ### _**1.4 Uppdatera när nya avsnitt kommer ut**_
 
@@ -96,23 +96,8 @@ Jag kommer att använda Git för att hantera olika versioner av min kod. Koden k
 
 ### 3.3 Kodstandard
 
-Återkommer till detta.
+Kodstandarden som används är LNU EsLint. 
 
 ### 3.4 Koddokumentation
-Jag kommer dokumentera min kod i själva koden med JsDoc och kommentarer. Detta för att personer utifrån ska kunna se min kod och förstå vad den gör. Jag kommer även använda mig av en README.md fil för att beskriva hur applikationen funkar, vad som krävs och kända buggar som inte hunnits återgäldas.
-
-## 4 Externa krav
-
-### 4.1 Etiska krav
-
-Återkommer till detta….
-
-### 4.2 Lagar & Standarder
-Viktigt att klargöra och följa lagar och etiska riktlinjer, särskilt med tanke på eventuell insamling av personuppgifter.
-Återkommer till detta…….
-Ska det finnas inloggningssystem? 
-Vilken typ av inloggningssystem kommer att användas och vilka personuppgifter kommer att samlas in och hur kommer de att lagras och användas?
-Ska det sparas några personuppgifter? 
-Ska det gå att tjäna pengar på webbsidan på något vis?
-Om det finns planer på att tjäna pengar på webbplatsen, vilken affärsmodell planerar du att använda och hur kommer du att implementera den?
+Jag kommer dokumentera min kod i själva koden med JsDoc och kommentarer. Detta för att personer utifrån ska kunna se min kod och förstå vad den gör. 
 
